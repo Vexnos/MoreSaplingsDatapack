@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "_author": "Vexnos",
+        "pack_format": 88,
+        "min_format": [88, 0],
+        "max_format": [88, 0],
+        "description": "Quad trees drop more saplings"
+    }
+}
